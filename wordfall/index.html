@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>Wordfall — Typing Game</title>
+    <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../asVished/index.html">#AsVish'ed</a>
+        <a class="back-link" href="../asVished/index.html">← Back to home</a>
+    </header>
+
+    <main>
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow">A little focus, a little flow</p>
+            <h1 id="page-title">Wordfall</h1>
+            <p class="intro-copy">Catch the words, or listen closely and spell them from memory.</p>
+        </section>
+
+        <section class="game-card" aria-label="Wordfall typing game">
+            <div class="game-toolbar">
+                <div class="stats" aria-live="polite">
+                    <div class="stat">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value score" id="score-value">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Time</span>
+                        <span class="stat-value"><span id="time-value">60</span><span class="stat-unit">s</span></span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Cleared</span>
+                        <span class="stat-value" id="cleared-value">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Missed</span>
+                        <span class="stat-value" id="missed-value">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Mistakes</span>
+                        <span class="stat-value"><span id="mistakes-value">0</span><span class="stat-unit">/5</span></span>
+                    </div>
+                </div>
+                <div class="toolbar-actions">
+                    <button class="action-button primary" id="start-button" type="button">Start game</button>
+                    <button class="action-button" id="replay-word-button" type="button" aria-label="Replay spoken word" hidden>↻ Replay word</button>
+                    <button class="action-button" id="sound-toggle" type="button" aria-label="Toggle music and sound effects" aria-pressed="true">Sound on</button>
+                    <button class="action-button" id="restart-button" type="button">Restart</button>
+                </div>
+            </div>
+
+            <div class="game-options">
+                <div class="option-group" role="group" aria-label="Game mode">
+                    <span class="option-label">Mode</span>
+                    <button class="option-button" type="button" data-mode="visible" aria-pressed="true">See &amp; type</button>
+                    <button class="option-button" type="button" data-mode="listen" aria-pressed="false">Listen &amp; type</button>
+                </div>
+                <div class="option-group">
+                    <label class="option-label" for="word-category">Word category</label>
+                    <select class="category-select" id="word-category">
+                        <option value="mixed">Mixed</option>
+                        <option value="everyday" selected>Everyday</option>
+                        <option value="nature">Nature</option>
+                        <option value="food">Food &amp; drink</option>
+                        <option value="animals">Animals</option>
+                        <option value="travel">Travel</option>
+                        <option value="technology">Technology</option>
+                        <option value="tricky">Tricky spelling</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="arena" id="arena" aria-label="Falling words play area">
+                <div class="start-prompt" id="start-prompt">
+                    <strong id="prompt-title">Ready to play?</strong>
+                    <span id="prompt-copy">Type a visible falling word to clear it for +100 points. Wrong guesses cost −25; five mistakes end the game.</span>
+                </div>
+                <div class="end-overlay" id="end-overlay" hidden>
+                    <strong>Nice run!</strong>
+                    <span id="end-summary"></span>
+                    <span class="final-score" id="final-score"></span>
+                </div>
+            </div>
+
+            <div class="correction-message" id="correction-message" role="status" aria-live="polite" hidden></div>
+
+            <form class="input-row" id="guess-form">
+                <label class="input-label" for="typing-input">Type a word</label>
+                <input
+                    class="typing-input"
+                    id="typing-input"
+                    type="text"
+                    placeholder="Start the game to begin..."
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    disabled
+                >
+            </form>
+
+            <div class="game-footer">
+                <div class="status" id="status" role="status" aria-live="polite">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span id="status-text">Press Start game when you're ready.</span>
+                </div>
+                <span>Tip: your typed letters highlight matching words.</span>
+            </div>
+        </section>
+    </main>
+
+    <audio id="page-music" src="assets/audio/TT_bgm.mp3" preload="none" loop></audio>
+    <audio id="game-music" src="assets/audio/game_bgm.mp3" preload="none" loop></audio>
+    <audio id="success-sound" src="assets/audio/success.mp3" preload="auto"></audio>
+    <audio id="wrong-sound" src="assets/audio/timeup_fah.mp3" preload="auto"></audio>
+
+    <script src="js/game.js"></script>
+</body>
+</html>

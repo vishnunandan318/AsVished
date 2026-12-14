@@ -147,12 +147,12 @@ function confettiGifts(){
     <div class="gift-tiles">
 
       <div class="gift-item" onclick="letter()">
-        <img src="img/gift_1_img.png" class="gift-img"/>
+        <img src="assets/images/gift_1_img.png" class="gift-img"/>
         <h3>Gift</h3>
       </div>
 
       <div class="gift-item" onclick="wordcloud()">
-        <img src="img/gift_2_img.png" class="gift-img"/>
+        <img src="assets/images/gift_2_img.png" class="gift-img"/>
         <h3>Gift</h3>
       </div>
 
@@ -218,7 +218,7 @@ function wordcloud(){
 
     card.innerHTML = `
         <h2>Words that define us ☁️</h2>
-        <img src="img/wordcloud1.png" class="wordcloud-img"/>
+        <img src="assets/images/wordcloud1.png" class="wordcloud-img"/>
         <br/><br/>
         <button onclick="backToGifts()">Back to Gifts</button>
     `;

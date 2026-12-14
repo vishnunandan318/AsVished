@@ -2,12 +2,16 @@
 
 ## Overview
 
-This repository is a set of static sites published from the repository root. Each experience owns its HTML, CSS, JavaScript, media, and documentation. `index.html` is a compatibility redirect to the landing page in `home/`. No build system or backend is required.
+This repository is a set of static sites published from the repository root. Each experience owns its HTML, CSS, JavaScript, media, and documentation. `index.html` forwards to the minimal landing page in `landing/`; the former page catalog remains in `home/`. No build system or backend is required.
 
 ## Folder map
 
 ```text
-home/                 Landing page and its CSS
+landing/              Minimal loading page and footer navigation
+home/                 Catalog page and its CSS
+about-me/             Developer portfolio
+  styles.css          Portfolio styles
+  app.js              Portfolio interactions
 asVished/             Wedding home, invitation, live links, gallery
   assets/images/      Wedding photos and event logos shared by pages
   assets/audio/       Wedding invitation music
@@ -36,7 +40,9 @@ Each experience folder has a `README.md` and `FUNCTIONS.md`. Wedding subpages sh
 
 | Experience | Canonical entry point |
 | --- | --- |
-| Landing page | [`home/index.html`](../home/index.html) |
+| Minimal landing page | [`landing/index.html`](../landing/index.html) |
+| Catalog | [`home/index.html`](../home/index.html) |
+| About Me portfolio | [`about-me/index.html`](../about-me/index.html) |
 | Wedding home | [`asVished/index.html`](../asVished/index.html) |
 | Wedding invitation | [`asVished/invitation/index.html`](../asVished/invitation/index.html) |
 | Wedding livestreams | [`asVished/live/index.html`](../asVished/live/index.html) |

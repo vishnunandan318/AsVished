@@ -1,6 +1,6 @@
 # AsVished
 
-AsVished is a collection of static pages organized as small, independent experiences. Start at the [site landing page](./home/index.html); the root [`index.html`](./index.html) forwards visitors there.
+AsVished is a collection of static pages organized as small, independent experiences. The [root landing page](./landing/index.html) is intentionally minimal; browse the [catalog](./home/index.html) for the wedding pages and projects.
 
 ## Pages
 
@@ -17,6 +17,7 @@ AsVished is a collection of static pages organized as small, independent experie
 - [Wordfall typing game](./wordfall/README.md)
 - [Valentine quiz](./valentine-quiz/README.md)
 - [Workout plan](./workout-plan/README.md)
+- [About Me portfolio](./about-me/README.md)
 
 Each experience has a `README.md` and `FUNCTIONS.md` describing its files and behavior. See the [architecture guide](./docs/architecture.md) for the repository map and the [branching workflow](./docs/branching.md) for contribution guidance.
 

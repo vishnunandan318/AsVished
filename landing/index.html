@@ -3,20 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#ffffff">
-    <title>AsVished</title>
+    <meta name="theme-color" content="#111827">
+    <meta name="description" content="Welcome to AsVish'ed Home — a small project garden surrounded by a winter bougainvillea forest.">
+    <title>AsVish'ed Home</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <main>
-        <p class="loading" role="status">Loading...</p>
+    <div class="snowfall" aria-hidden="true">
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+        <span class="snowflake"></span><span class="snowflake"></span>
+    </div>
+
+    <main class="page-shell">
+        <header class="masthead">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> A LITTLE CORNER OF THE INTERNET</p>
+            <h1>AsVish'ed <span>Home</span></h1>
+            <p class="intro">Find your way through our little project garden, tucked inside a winter bougainvillea forest.</p>
+        </header>
+
+        <figure class="tree-scene">
+            <svg viewBox="0 0 900 440" role="img" aria-labelledby="tree-title tree-description">
+                <title id="tree-title">A snowy bougainvillea tree</title>
+                <desc id="tree-description">A spreading tree with rosy bougainvillea blossoms, evergreen leaves, and snow-covered branches.</desc>
+                <defs>
+                    <linearGradient id="trunk-gradient" x1="0" x2="1" y1="0" y2="0">
+                        <stop offset="0" stop-color="#543d39"/>
+                        <stop offset=".48" stop-color="#a66c5c"/>
+                        <stop offset="1" stop-color="#59403b"/>
+                    </linearGradient>
+                    <linearGradient id="snow-gradient" x1="0" x2="0" y1="0" y2="1">
+                        <stop offset="0" stop-color="#fff" stop-opacity=".96"/>
+                        <stop offset="1" stop-color="#d9e8f4" stop-opacity=".72"/>
+                    </linearGradient>
+                    <radialGradient id="flower-gradient" cx=".35" cy=".3">
+                        <stop offset="0" stop-color="#ffd1e7"/>
+                        <stop offset="1" stop-color="#d85e9e"/>
+                    </radialGradient>
+                </defs>
+
+                <path class="distant-tree" d="M0 390 55 245l30 77 41-155 52 174 38-105 52 157 45-117 51 142H0zm900 0-58-155-30 77-41-155-52 174-38-105-52 157-45-117-51 142h367z"/>
+                <path class="ground" d="M0 391c130-30 210 8 323-6 101-13 177-11 275 1 124 16 198-14 302 5v49H0z"/>
+
+                <g class="tree-branches">
+                    <path class="branch" d="M449 410c10-88-9-147 5-226 8-46 2-82-9-129"/>
+                    <path class="branch" d="M451 311c-62-45-117-54-182-71-41-11-79-35-110-67"/>
+                    <path class="branch" d="M450 276c65-49 124-76 195-90 53-10 91-35 125-70"/>
+                    <path class="branch" d="M451 232c-44-61-71-101-112-135-31-26-57-40-91-51"/>
+                    <path class="branch" d="M454 224c40-65 76-107 130-144 30-21 62-34 96-45"/>
+                    <path class="branch" d="M453 348c71-20 142-20 216-7 48 9 88 4 131-11"/>
+                    <path class="branch" d="M450 358c-70-16-137-9-211 10-48 12-91 8-130-7"/>
+                    <path class="branch-snow" d="M450 182c-7-43-4-78-11-119m-166 177c-41-11-79-35-110-67m483 13c53-10 91-35 125-70m-432-19c-31-26-57-40-91-51m361-6c30-21 62-34 96-45"/>
+                </g>
+
+                <g class="leaves">
+                    <ellipse cx="273" cy="210" rx="33" ry="12" transform="rotate(24 273 210)"/>
+                    <ellipse cx="358" cy="139" rx="35" ry="12" transform="rotate(40 358 139)"/>
+                    <ellipse cx="594" cy="182" rx="37" ry="12" transform="rotate(-22 594 182)"/>
+                    <ellipse cx="535" cy="123" rx="34" ry="12" transform="rotate(-38 535 123)"/>
+                    <ellipse cx="314" cy="326" rx="36" ry="12" transform="rotate(-12 314 326)"/>
+                    <ellipse cx="620" cy="325" rx="39" ry="13" transform="rotate(12 620 325)"/>
+                    <ellipse cx="424" cy="180" rx="32" ry="11" transform="rotate(-68 424 180)"/>
+                    <ellipse cx="483" cy="190" rx="31" ry="11" transform="rotate(68 483 190)"/>
+                    <ellipse cx="213" cy="285" rx="35" ry="12" transform="rotate(12 213 285)"/>
+                    <ellipse cx="690" cy="267" rx="36" ry="12" transform="rotate(-12 690 267)"/>
+                </g>
+
+                <g class="flower-cluster">
+                    <circle cx="180" cy="144" r="15"/><circle cx="201" cy="133" r="13"/><circle cx="213" cy="153" r="15"/><circle cx="194" cy="166" r="14"/>
+                    <circle cx="292" cy="105" r="14"/><circle cx="312" cy="92" r="15"/><circle cx="326" cy="110" r="14"/><circle cx="309" cy="123" r="13"/>
+                    <circle cx="399" cy="68" r="13"/><circle cx="419" cy="55" r="15"/><circle cx="438" cy="68" r="14"/><circle cx="421" cy="82" r="13"/>
+                    <circle cx="518" cy="72" r="14"/><circle cx="538" cy="59" r="15"/><circle cx="555" cy="72" r="14"/><circle cx="539" cy="87" r="13"/>
+                    <circle cx="648" cy="111" r="14"/><circle cx="667" cy="99" r="15"/><circle cx="686" cy="115" r="14"/><circle cx="669" cy="130" r="13"/>
+                    <circle cx="747" cy="157" r="14"/><circle cx="765" cy="145" r="15"/><circle cx="783" cy="160" r="14"/><circle cx="763" cy="174" r="13"/>
+                    <circle cx="264" cy="260" r="14"/><circle cx="284" cy="247" r="15"/><circle cx="303" cy="264" r="14"/><circle cx="283" cy="278" r="13"/>
+                    <circle cx="579" cy="253" r="14"/><circle cx="599" cy="240" r="15"/><circle cx="617" cy="256" r="14"/><circle cx="599" cy="271" r="13"/>
+                </g>
+
+                <g class="snow-caps">
+                    <path d="M166 135c18-14 35-12 52 2 14-13 31-13 44 2 15-10 28-8 39 5-42-9-84-5-135-9zm114-46c17-15 33-14 49 1 14-11 29-9 42 5-33-7-62-7-91-6zm107-35c17-13 33-12 48 2 13-9 26-7 36 4-28-4-57-5-84-6zm119 0c16-13 32-11 46 3 12-9 27-6 37 6-29-6-55-8-83-9zm126 41c16-13 31-10 45 4 13-9 26-6 35 6-27-5-54-8-80-10zm98 46c16-12 30-10 43 4 12-8 24-5 34 6-25-4-52-7-77-10z"/>
+                </g>
+            </svg>
+        </figure>
+
+        <section class="project-section" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">GROWING A LITTLE AT A TIME</p>
+                <h2 id="projects-title">Choose a path</h2>
+                <p>Every branch leads somewhere we’ve made.</p>
+            </div>
+            <nav class="project-grid" aria-label="Explore AsVished pages and projects">
+                <a class="project-link" href="../wedding/index.html">
+                    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23 24 9l17 14v17H7z"/><path d="M19 40V27h10v13"/><path d="M24 20c-4-5-10 1 0 7 10-6 4-12 0-7z"/></svg>
+                    <span><strong>Wedding Home</strong><small>Our celebration</small></span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="project-link" href="../home/index.html">
+                    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="9" width="32" height="30" rx="4"/><path d="M8 18h32M19 18v21m10-21v21"/></svg>
+                    <span><strong>Catalog</strong><small>All the pages</small></span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="project-link" href="../wordfall/index.html">
+                    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="13" width="36" height="25" rx="4"/><path d="M11 20h4m4 0h4m4 0h4m4 0h3M12 27h5m4 0h5m4 0h6M19 33h11"/><path d="m23 5 2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>
+                    <span><strong>Wordfall</strong><small>Typing game</small></span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="project-link" href="../valentine-quiz/index.html">
+                    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40S7 30 7 18c0-9 11-13 17-4 6-9 17-5 17 4 0 12-17 22-17 22z"/><path d="M15 21h5l3-6 4 12 3-6h4"/></svg>
+                    <span><strong>Valentine Quiz</strong><small>A little love</small></span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="project-link" href="../workout-plan/index.html">
+                    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18v12m6-17v22m20-22v22m6-17v12M14 24h20"/></svg>
+                    <span><strong>Workout Plan</strong><small>Move with purpose</small></span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="project-link" href="../about-me/index.html">
+                    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m17 14-10 10 10 10m14-20 10 10-10 10M27 9l-6 30"/></svg>
+                    <span><strong>About Me</strong><small>Vishnu’s portfolio</small></span>
+                    <span class="arrow" aria-hidden="true">↗</span>
+                </a>
+            </nav>
+        </section>
     </main>
-    <footer>
+
+    <footer class="site-footer">
         <p>AsVished is a small home for wedding memories and personal projects.</p>
-        <nav aria-label="More about AsVished">
-            <a href="../home/index.html">Catalog</a>
-            <a href="../about-me/">About Me</a>
-        </nav>
+        <span>Made with love, growing quietly.</span>
     </footer>
 </body>
 </html>

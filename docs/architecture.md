@@ -2,17 +2,18 @@
 
 ## Overview
 
-This repository is a set of static sites published from the repository root. Each experience owns its HTML, CSS, JavaScript, media, and documentation. `index.html` forwards to the minimal landing page in `landing/`; the former page catalog remains in `home/`. No build system or backend is required.
+This repository is a set of static sites published from the repository root. Each experience owns its HTML, CSS, JavaScript, media, and documentation. `index.html` forwards to AsVish'ed Home in `landing/`; the page directory remains in `home/`. The landing page uses inline SVG and CSS for its tree and snowfall, with no build system or backend required.
 
 ## Folder map
 
 ```text
-landing/              Minimal loading page and footer navigation
+landing/              AsVish'ed Home with project links and CSS snowfall
 home/                 Catalog page and its CSS
 about-me/             Developer portfolio
   styles.css          Portfolio styles
   app.js              Portfolio interactions
-asVished/             Wedding home, invitation, live links, gallery
+wedding/              Wedding dashboard, invitation, live links, gallery
+  invite.html         Invitation redirect alias
   assets/images/      Wedding photos and event logos shared by pages
   assets/audio/       Wedding invitation music
   css/                Wedding page stylesheets
@@ -40,22 +41,22 @@ Each experience folder has a `README.md` and `FUNCTIONS.md`. Wedding subpages sh
 
 | Experience | Canonical entry point |
 | --- | --- |
-| Minimal landing page | [`landing/index.html`](../landing/index.html) |
+| AsVish'ed Home | [`landing/index.html`](../landing/index.html) |
 | Catalog | [`home/index.html`](../home/index.html) |
 | About Me portfolio | [`about-me/index.html`](../about-me/index.html) |
-| Wedding home | [`asVished/index.html`](../asVished/index.html) |
-| Wedding invitation | [`asVished/invitation/index.html`](../asVished/invitation/index.html) |
-| Wedding livestreams | [`asVished/live/index.html`](../asVished/live/index.html) |
-| Wedding gallery | [`asVished/gallery/index.html`](../asVished/gallery/index.html) |
+| Wedding home | [`wedding/index.html`](../wedding/index.html) |
+| Wedding invitation | [`wedding/invitation/index.html`](../wedding/invitation/index.html) |
+| Wedding livestreams | [`wedding/live/index.html`](../wedding/live/index.html) |
+| Wedding gallery | [`wedding/gallery/index.html`](../wedding/gallery/index.html) |
 | Wordfall | [`wordfall/index.html`](../wordfall/index.html) |
 | Valentine quiz | [`valentine-quiz/index.html`](../valentine-quiz/index.html) |
 | Workout plan | [`workout-plan/index.html`](../workout-plan/index.html) |
 
-Root-level pages such as `asVished.html`, `invite.html`, `gallery.html`, `typing-test.html`, and `workoutplan.html` remain as redirect shims for old bookmarks and links. `gallary.html` is also retained as a redirect for the historical misspelling. The former `suprizee/index.html` path redirects to the Valentine app.
+The root `asVished.html` and `asVished-live.html` files remain as compatibility redirects into `wedding/`. The wedding invitation alias is `wedding/invite.html`; the root `gallery.html`, `gallary.html`, `typing-test.html`, and `workoutplan.html` aliases have been removed. Wordfall remains under `wordfall/`. The former `suprizee/index.html` path redirects to the Valentine app.
 
 ## Data and external services
 
-There are no local video files or configured database. Livestreams and RSVP are external links; RSVP is hosted by WithJoy. Wordfall word categories are defined in `wordfall/js/game.js`. The older scripts in `asVished/js/legacy/` point at placeholder database URLs and are not loaded by the current pages.
+There are no local video files or configured database. Livestreams and RSVP are external links; RSVP is hosted by WithJoy. Wordfall word categories are defined in `wordfall/js/game.js`. The older scripts in `wedding/js/legacy/` point at placeholder database URLs and are not loaded by the current pages.
 
 ## Preview and deployment
 

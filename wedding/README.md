@@ -1,10 +1,11 @@
 # Wedding pages
 
-This folder contains the wedding home, invitation, event livestream links, and photo gallery. These pages share media in `assets/` rather than keeping duplicate copies beside each page.
+This folder contains the wedding home dashboard, invitation, event livestream links, and photo gallery. These pages share media in `assets/` rather than keeping duplicate copies beside each page.
 
 ## Files
 
 - `index.html` — wedding home and navigation.
+- `invite.html` — friendly redirect to the canonical invitation page.
 - `invitation/index.html` — invitation card and intro music.
 - `live/index.html` — external livestream links with event logos.
 - `gallery/index.html` — wedding slideshow and engagement video link.

@@ -1,16 +1,16 @@
 # AsVished
 
-AsVished is a collection of static pages organized as small, independent experiences. The [root landing page](./landing/index.html) is intentionally minimal; browse the [catalog](./home/index.html) for the wedding pages and projects.
+AsVished is a collection of static pages organized as small, independent experiences. The [root landing page](./landing/index.html) is AsVish'ed Home, a snowy bougainvillea tree with links to the pages and projects. Browse the [catalog](./home/index.html) for the full directory.
 
 ## Pages
 
-### Wedding — [`asVished/`](./asVished/README.md)
+### Wedding — [`wedding/`](./wedding/README.md)
 
-- [Wedding home](./asVished/index.html)
+- [Wedding home](./wedding/index.html)
 - [RSVP](https://withjoy.com/AsVished/welcome) (hosted by WithJoy)
-- [Invitation](./asVished/invitation/index.html)
-- [Livestream links](./asVished/live/index.html)
-- [Photo gallery](./asVished/gallery/index.html)
+- [Invitation](./wedding/invitation/index.html)
+- [Livestream links](./wedding/live/index.html)
+- [Photo gallery](./wedding/gallery/index.html)
 
 ### Other experiences
 

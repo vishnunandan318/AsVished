@@ -2,10 +2,13 @@
 
 ## Current pages
 
-- `index.html` presents the wedding details and links to the live page, RSVP, and Wordfall.
+- `index.html` presents the wedding details and dashboard links to RSVP, the invitation, livestreams, and gallery.
+- `invite.html` forwards to the canonical `invitation/index.html` page.
 - `invitation/index.html` presents the invitation and attempts to autoplay `assets/audio/intro-song.mp3`. Browsers may require a user gesture before playing audio. Its button returns to the wedding home.
 - `live/index.html` displays event logos linked to the corresponding YouTube streams.
 - `gallery/index.html` presents the slideshow and an external engagement video link.
+
+Wordfall remains a separate project and is linked from the main catalog and AsVish'ed Home, not from this wedding dashboard.
 
 ## Gallery JavaScript
 
